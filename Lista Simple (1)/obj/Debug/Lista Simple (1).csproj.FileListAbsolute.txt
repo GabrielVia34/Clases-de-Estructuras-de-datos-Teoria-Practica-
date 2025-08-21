@@ -1,0 +1,11 @@
+C:\Users\UPN\Desktop\Semana 1 Gabriel\Estructura de datos_Gabriel\Lista Simple (1)\bin\Debug\Lista Simple (1).exe.config
+C:\Users\UPN\Desktop\Semana 1 Gabriel\Estructura de datos_Gabriel\Lista Simple (1)\bin\Debug\Lista Simple (1).exe
+C:\Users\UPN\Desktop\Semana 1 Gabriel\Estructura de datos_Gabriel\Lista Simple (1)\bin\Debug\Lista Simple (1).pdb
+C:\Users\UPN\Desktop\Semana 1 Gabriel\Estructura de datos_Gabriel\Lista Simple (1)\obj\Debug\Lista Simple (1).csproj.AssemblyReference.cache
+C:\Users\UPN\Desktop\Semana 1 Gabriel\Estructura de datos_Gabriel\Lista Simple (1)\obj\Debug\Lista_Simple__1_.Form1.resources
+C:\Users\UPN\Desktop\Semana 1 Gabriel\Estructura de datos_Gabriel\Lista Simple (1)\obj\Debug\Lista_Simple__1_.Properties.Resources.resources
+C:\Users\UPN\Desktop\Semana 1 Gabriel\Estructura de datos_Gabriel\Lista Simple (1)\obj\Debug\Lista Simple (1).csproj.GenerateResource.cache
+C:\Users\UPN\Desktop\Semana 1 Gabriel\Estructura de datos_Gabriel\Lista Simple (1)\obj\Debug\Lista Simple (1).csproj.CoreCompileInputs.cache
+C:\Users\UPN\Desktop\Semana 1 Gabriel\Estructura de datos_Gabriel\Lista Simple (1)\obj\Debug\Lista Simple (1).exe
+C:\Users\UPN\Desktop\Semana 1 Gabriel\Estructura de datos_Gabriel\Lista Simple (1)\obj\Debug\Lista Simple (1).pdb
+C:\Users\UPN\Desktop\Semana 1 Gabriel\Estructura de datos_Gabriel\Lista Simple (1)\obj\Debug\Lista Simple (1).exe.config
